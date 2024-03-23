@@ -4,7 +4,7 @@
 - [Nuxt TailwindCSS](https://tailwindcss.nuxtjs.org/).
 
 ## Prerequisites
-- min. Windows 10 with WSL,
+- min. Windows 10 with [WSL](https://learn.microsoft.com/pl-pl/windows/wsl/install),
 - local environment (if you haven't already):
   - [VS Code](https://code.visualstudio.com/) with [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial) extension,
   - [Git Bash](https://gitforwindows.org/)
