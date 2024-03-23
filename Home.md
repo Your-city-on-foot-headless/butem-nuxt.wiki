@@ -25,7 +25,7 @@
 - open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-nuxt* directory:  
 ![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
 
-- open a Terminal (marked beneath on a top right side), type in `git status` - you should see info that you are on branch *main*,
+- open an integrated terminal in VS Code (marked beneath on a top right side), type in `git status` - you should see info that you are on branch *main*,  
 - checkout to branch *dev*: `git checkout dev` - this is a branch for development, you should create all your working branches from this one,
 - install [Node Version Manager](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) and [pnpm](https://pnpm.io/installation#using-npm):  
 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash` - after installation verify your version by `nvm -v`  
