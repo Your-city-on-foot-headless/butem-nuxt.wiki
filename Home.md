@@ -3,7 +3,7 @@
 - [Nuxt Image](https://image.nuxt.com/),
 - [Nuxt TailwindCSS](https://tailwindcss.nuxtjs.org/).
 
-## Prerequisites:
+## Prerequisites
 - min. Windows 10 with WSL,
 - local environment (if you haven't already):
   - [VS Code](https://code.visualstudio.com/) with [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial) extension,
