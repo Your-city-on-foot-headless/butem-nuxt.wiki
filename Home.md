@@ -6,7 +6,7 @@
 ## Prerequisites
 - min. Windows 10 with [WSL](https://learn.microsoft.com/pl-pl/windows/wsl/install),
 - local environment (if you haven't already):
-  - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to install those plugins via VS Code Extensions tab)):  
+  - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to *__install those plugins via VS Code Extensions tab__*)):  
     - [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial),  
     - [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh),
   - [Git Bash](https://gitforwindows.org/)
