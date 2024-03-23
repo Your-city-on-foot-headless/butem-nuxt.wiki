@@ -31,7 +31,6 @@
 Install the dependencies:
 
 ```bash
-# pnpm
 pnpm install
 ```
 
@@ -42,7 +41,6 @@ pnpm install
 Start the development server on `http://localhost:3000` (automatically opens a browser):
 
 ```bash
-# pnpm
 pnpm dev -o
 ```
 
@@ -51,7 +49,6 @@ pnpm dev -o
 Build the application for stage environment:
 
 ```bash
-# pnpm
 pnpm run stage
 ```
 
@@ -60,7 +57,6 @@ pnpm run stage
 Build the application for production:
 
 ```bash
-# pnpm
 pnpm run build
 ```
 
