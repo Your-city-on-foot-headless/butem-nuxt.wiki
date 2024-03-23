@@ -24,8 +24,8 @@
 
 - open a Terminal (marked beneath on a top right side), type in `git status` - you should see info that you are on branch *main*,
 - checkout to branch *dev*: `git checkout dev` - this is a branch for development, you should create all your working branches from this one,
-- install [Node Version Manager](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) and [pnpm](https://pnpm.io/installation#using-npm):
-`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash` - after installation verify your version by `nvm -v`
+- install [Node Version Manager](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) and [pnpm](https://pnpm.io/installation#using-npm):  
+`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash` - after installation verify your version by `nvm -v`  
 `npm install -g pnpm`
 
 Install the dependencies:
