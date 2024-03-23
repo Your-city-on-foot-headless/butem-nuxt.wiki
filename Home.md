@@ -1,4 +1,4 @@
-# A front part of Butem po mieście project, build on [Nuxt 3](https://nuxt.com/) with:
+# A front part of Butem po mieście project, built on [Nuxt 3](https://nuxt.com/) with:
 - [Nuxt UI](https://ui.nuxt.com/),
 - [Nuxt Image](https://image.nuxt.com/),
 - [Nuxt TailwindCSS](https://tailwindcss.nuxtjs.org/).
