@@ -67,6 +67,5 @@ pnpm run build
 Locally preview production build:
 
 ```bash
-# pnpm
 pnpm run preview
 ```
