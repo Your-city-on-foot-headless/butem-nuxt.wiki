@@ -23,7 +23,7 @@
 `git clone https://github.com/Your-city-on-foot-headless/butem-bedrock-wp.git butem-bedrock-wp`
 
 ## Setup
-- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-nuxt* directory:  
+- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *__butem-nuxt__* directory:  
 
 ![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
 
