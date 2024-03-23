@@ -10,7 +10,10 @@
   - [Git Bash](https://gitforwindows.org/)
 - both projects ([butem-bedrock-wp](https://github.com/Your-city-on-foot-headless/butem-bedrock-wp) and [butem-nuxt](https://github.com/Your-city-on-foot-headless/butem-nuxt)) are in the same location ( __headless-nuxt-wp__ directory ) on Ubuntu:
   - go to Windows Explorer -> Ubuntu:  
+  
+
 ![image](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/e1e6283e-6330-4114-9b8b-32ba5de566f9)  
+  
   - create directories _projects/headless-nuxt-wp_ in _home/[your_user]_, ie.: `home/[your_user]/projects/headless-nuxt-wp`,
   - enter the `projects/headless-nuxt-wp` directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
   - ensure that your current path starts with `://wsl.localhost/...` and ends with `.../headless-nuxt-wp`,
