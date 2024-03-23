@@ -6,12 +6,13 @@
 ## Prerequisites
 - min. Windows 10 with [WSL](https://learn.microsoft.com/pl-pl/windows/wsl/install),
 - local environment (if you haven't already):
-  - [VS Code](https://code.visualstudio.com/) with [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial) extension,
+  - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to install those plugins via VS Code Extensions tab)):  
+    - [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial),  
+    - [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh),
   - [Git Bash](https://gitforwindows.org/)
 - both projects ([butem-bedrock-wp](https://github.com/Your-city-on-foot-headless/butem-bedrock-wp) and [butem-nuxt](https://github.com/Your-city-on-foot-headless/butem-nuxt)) are in the same location ( __headless-nuxt-wp__ directory ) on Ubuntu:
   - go to Windows Explorer -> Ubuntu:  
   
-
     ![image](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/e1e6283e-6330-4114-9b8b-32ba5de566f9)  
   
   - create directories _projects/headless-nuxt-wp_ in _home/[your_user]_, ie.: `home/[your_user]/projects/headless-nuxt-wp`,
