@@ -13,7 +13,7 @@
 ![image](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/e1e6283e-6330-4114-9b8b-32ba5de566f9)  
   - create directories _projects/headless-nuxt-wp_ in _home/[your_user]_, ie.: `home/[your_user]/projects/headless-nuxt-wp`,
   - enter the `projects/headless-nuxt-wp` directory and from a context menu (right-click mouse button) choose _Git Bash Here_,
-  - ensure that your current path starts with ://wsl.localhost/... - because you want to create a project on Linux part, not on Windows,
+  - ensure that your current path starts with `://wsl.localhost/...`,
   - clone both repos (paste those exact commands in order to create the same directories):  
 `git clone https://github.com/Your-city-on-foot-headless/butem-nuxt.git butem-nuxt`  
 `git clone https://github.com/Your-city-on-foot-headless/butem-bedrock-wp.git butem-bedrock-wp`
